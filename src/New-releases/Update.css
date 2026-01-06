@@ -1,0 +1,542 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.browseAll {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+  width: 99vw;
+  margin-left: -1.7vw;
+  margin-top: 2.6vw;
+}
+
+/* ===========================
+   ✅ HEADER
+ ===========================*/
+.headerSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 6%;
+}
+
+.glowText {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.cartIcon {
+  cursor: pointer;
+  font-size: 1.6rem;
+  position: relative;
+}
+
+.cartIcon span {
+  background: crimson;
+  border-radius: 50%;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  position: absolute;
+  top: -8px;
+  right: -12px;
+}
+
+/* Divider */
+.line {
+  margin-top: 5px;
+}
+
+
+/* ===========================
+   ✅ FILTER
+ ===========================*/
+.filterBox {
+  text-align: center;
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+  width: 90vw;
+  margin-left: 4vw;
+}
+
+.priceNumber {
+  color: #ff6a00;
+  font-weight: bold;
+}
+
+input[type="range"] {
+  width: 55%;
+  margin-top: 0.6rem;
+}
+
+
+/* ===========================
+   ✅ GAME CARDS
+ ===========================*/
+.gameGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem 5%;
+}
+
+.gameCard {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s;
+  position: relative;
+}
+
+.gameCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+}
+
+.imageWrap {
+  position: relative;
+}
+
+.imageWrap img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.discountBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: crimson;
+  padding: 4px 8px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.cardContent {
+  padding: 1rem;
+  text-align: center;
+}
+
+.priceSection {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.newPrice {
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+.addCartBtn {
+  margin-top: 0.8rem;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.addCartBtn:hover {
+  transform: scale(1.05);
+}
+
+.addCartBtn.addedToCart {
+  background: #00c853;
+}
+
+.noResults {
+  text-align: center;
+  opacity: 0.8;
+}
+
+
+/* ===========================
+   ✅ CART SIDEBAR
+ ===========================*/
+.cartSidebar {
+  position: fixed;
+  right: -400px;
+  top: 0;
+  width: 360px;
+  height: 100%;
+  background: rgba(30, 30, 30, 0.95);
+  transition: 0.4s;
+  padding: 1rem;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.cartSidebar.cartOpen {
+  right: 0;
+}
+
+.cartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6vw;
+}
+
+.closeCart {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+}
+
+.cartItemList {
+  margin-top: 1rem;
+}
+
+.cartItemList li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.cartItemList img {
+  width: 55px;
+  border-radius: 6px;
+}
+
+.cartDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.qtyControls {
+  display: flex;
+  gap: 8px;
+}
+
+.qtyControls button {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.deleteItem {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.cartTotalBox {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.checkoutBtn {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 10px;
+}
+
+.cartOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 90;
+}
+
+/* Glow Button */
+.glowBtn {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border: none;
+  border-radius: 25px;
+  padding: 0.8rem 1.6rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.glowBtn:hover {
+  box-shadow: 0 0 20px #ff6a00;
+  transform: scale(1.05);
+}
+
+
+/* ===========================
+   ✅ FOOTER
+ ===========================*/
+.footerSection {
+  background-color: #1c1b1b;
+  width: 100vw;
+  height: 38.5vh;
+  margin-top: 7vw;
+}
+
+.footerLinks {
+  display: flex;
+  position: absolute;
+  margin-top: 2.9vw;
+  margin-left: 31vh;
+  font-size: 1vw;
+  gap: 1.8vw;
+}
+
+.footerLinks a {
+  text-decoration: none;
+  color: white;
+}
+
+.footerOptions {
+  position: absolute;
+  background-color: #424040;
+  width: 100vw;
+  height: 12vh;
+  margin-top: 5.5vw;
+}
+
+.gogIcon {
+  margin-left: 15vw;
+  margin-top: 1vw;
+  height: 8vh;
+  width: 3vw;
+}
+
+.languageBox {
+  margin-left: 18.9vw;
+  margin-top: -3.2vw;
+  font-size: 0.8vw;
+  display: flex;
+  gap: 1.7vw;
+  font-weight: 700;
+  color: gray;
+}
+
+.languageBox p:nth-child(2) {
+  color: rgb(203, 124, 223);
+}
+
+.currencyBox {
+  margin-left: 18.9vw;
+  margin-top: -0.8vw;
+  font-size: 0.8vw;
+  gap: 2vw;
+  font-weight: 700;
+  display: flex;
+  color: gray;
+}
+
+.currencyBox p:nth-child(2) {
+  color: rgb(203, 124, 223);
+}
+
+.downloadSection {
+  margin-left: 62vw;
+  margin-top: -5.2vw;
+  width: 15vw;
+}
+
+.downloadBtn {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+  color: white;
+  border: none;
+  padding: 6px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(156, 39, 176, 0.6);
+  transition: 0.3s ease;
+}
+
+.downloadBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(156, 39, 176, 0.9);
+}
+
+.footerLegal {
+  margin-left: 15.2vw;
+  margin-top: 3vw;
+  font-size: 0.8vw;
+  display: flex;
+  gap: 1.7vw;
+  font-weight: 600;
+  color: rgb(160, 158, 158);
+}
+
+.footerEnd {
+  margin-left: 15.2vw;
+  margin-top: -0.4vw;
+  font-size: 0.8vw;
+  font-weight: 600;
+  color: rgb(145, 142, 142);
+}
+
+/* Glass effect class reused globally */
+.glassEffect {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+}
+
+@media (max-width: 480px){
+   
+  .browseAll{
+     margin-left: -9vw;
+  width: 105vw;
+  }
+
+  .headerSection{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vw 7vw;
+  margin-top: 11vw;
+  }
+
+  .gameGrid{
+    margin-left: 2vw;
+  }
+
+  #fill{
+    margin-left: 7vw;
+    margin-top: 5vw;
+  }
+
+  .footerSection {
+  background-color: #1c1b1b;
+      width: 103vw;
+      height: 20vh;
+}
+
+.footerLinks {
+ display: flex;
+      position: absolute;
+      margin-top: 1.9vw;
+      margin-left: 8vh;
+      font-size: 1.5vw;
+      gap: 1.8vw;
+}
+
+.footerLinks a {
+  text-decoration: none;
+  color: white;
+}
+
+.footerOptions {
+  position: absolute;
+      background-color: #424040;
+      width: 103vw;
+      height: 17vh;
+      margin-top:5.5vw;
+}
+
+.gogIcon {
+ margin-left: 45vw;
+      margin-top: 5vw;
+      height: 5vh;
+      width: 8vw;
+}
+
+.languageBox {
+   margin-left:14vw ;
+      margin-top:1.2vw;
+      font-size:2vw;
+      color: gray;
+      font-family: sans-serif;
+      font-weight: 700;
+      display: flex;
+      gap: 1.7vw;
+}
+
+.languageBox p:nth-child(2) {
+ color: rgb(203, 124, 223); 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.currencyBox {
+  margin-left:14vw ;
+      margin-top:-2vw;
+      font-size:2vw;
+      color: gray;
+      font-family: sans-serif;
+      font-weight: 700;
+      display: flex;
+      gap: 2vw;
+}
+
+
+
+.downloadSection {
+  margin-left: 62vw;
+  margin-top: -4.4vw;
+  width: 15vw;
+}
+
+.downloadBtn {
+  display: none;
+  align-items: center;
+  background: linear-gradient(90deg, #6a1b9a, #9c27b0);
+  color: white;
+  border: none;
+  padding: 6px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(156, 39, 176, 0.6);
+  transition: 0.3s ease;
+}
+
+.downloadBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(156, 39, 176, 0.9);
+}
+
+.footerLegal {
+   margin-left:22.4vw ;
+      margin-top:3.5vw;
+      font-size:1.4vw;
+      color: rgb(160, 158, 158);
+      font-weight: 600;
+      display: flex;
+      gap: 1.7vw;
+}
+
+.footerEnd {
+ margin-left:-54vw ;
+      margin-top:-1vw;
+      font-size:1.8vw;
+      color: rgb(145, 142, 142);
+      font-weight: 600;
+      display: none;
+}
+
+/* Glass effect class reused globally */
+.glassEffect {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+}
+
+}

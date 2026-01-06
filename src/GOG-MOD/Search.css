@@ -1,0 +1,186 @@
+.contant-all {
+  text-align: center;
+  padding: 20px;
+  background-color: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+  margin-left: -3vw;
+  margin-top: 2.7vw;
+  width: 100vw;
+}
+
+.browse1 {
+  font-size: 2rem;
+  margin-top: 6vw;
+  margin-left: -3.4vw;
+}
+
+.new1 {
+  width: 60%;
+  margin: 10px auto;
+  border: 1px solid #6c63ff;
+}
+
+.search-container {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.search-input {
+  width: 60%;
+  max-width: 500px;
+  padding: 12px 16px;
+  border-radius: 30px;
+  border: 1px solid #888;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px #6c63ff;
+}
+
+.mods {
+  font-size: 1.5rem;
+  margin: 20px 0;
+}
+
+.node {
+  width: 150px;
+  margin: 10px auto 30px;
+  border: 1px solid #6c63ff;
+}
+
+.overall-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+  justify-items: center;
+}
+
+.card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(108, 99, 255, 0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.content {
+  padding: 15px;
+}
+
+.content h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: rgb(130, 130, 130);
+  margin-left: -1vw;
+}
+
+.price-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.discount {
+  color: #ff4444;
+  font-weight: bold;
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.new-price {
+  color: #00ff88;
+  font-weight: bold;
+}
+
+.no-results {
+  text-align: center;
+  font-size: 18px;
+  color: #999;
+  margin-top: 30px;
+}
+
+/* 🌐 Responsive Design */
+@media (max-width: 1024px) {
+  .search-input {
+    width: 70%;
+  }
+
+  .browse {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-input {
+    width: 80%;
+  }
+
+  .card img {
+    height: 160px;
+  }
+
+  .content h3 {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .browse {
+    font-size: 1.5rem;
+  }
+
+  .search-input {
+    width: 90%;
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .overall-div {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+     margin-left: -12vw;
+  }
+
+  .card {
+    width: 750px;
+    height: 88vw;
+    margin-left: 25vw;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .content h3 {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.support-wrapper {
+  background: radial-gradient(circle at top, #06000f, #000);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ===== Hero Section ===== */
+.support-hero {
+  position: relative;
+  text-align: center;
+  padding: 140px 20px;
+  background: linear-gradient(120deg, #120033, #000);
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: radial-gradient(circle, rgba(0, 234, 255, 0.2), transparent 70%);
+  animation: pulse 4s infinite alternate;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.hero-title {
+  font-family: "Orbitron", sans-serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px #00eaff, 0 0 40px #ff0077;
+}
+
+.hero-title span {
+  color: #00eaff;
+  text-shadow: 0 0 30px #00eaff;
+}
+
+.hero-desc {
+  max-width: 700px;
+  margin: 20px auto;
+  color: #bbb;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.hero-btn {
+  margin-top: 30px;
+  background: linear-gradient(90deg, #ff0077, #00eaff);
+  padding: 12px 35px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #00eaff, 0 0 40px #ff0077;
+}
+
+/* ===== Support Boxes ===== */
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  padding: 80px 8%;
+}
+
+.support-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 30px 25px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.support-box:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 40px rgba(0, 234, 255, 0.3);
+}
+
+.icon {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 20px #00eaff;
+}
+
+.support-box h2 {
+  font-family: "Orbitron", sans-serif;
+  color: #00eaff;
+  margin-bottom: 10px;
+}
+
+.support-box p {
+  color: #bbb;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.support-box button {
+  background: linear-gradient(90deg, #ff0077, #00eaff);
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px 25px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.support-box button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #ff0077, 0 0 30px #00eaff;
+}
+
+/* ===== Form Section ===== */
+.support-form-section {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #000, #0a0020);
+}
+
+.support-form-section h2 {
+  font-size: 2.5rem;
+  font-family: "Orbitron", sans-serif;
+  color: #00eaff;
+  text-shadow: 0 0 20px #00eaff;
+}
+
+.support-form-section p {
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+.support-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.support-form input,
+.support-form select,
+.support-form textarea {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 12px 15px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.support-form input:focus,
+.support-form textarea:focus {
+  border-color: #00eaff;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+.support-form button {
+  margin-top: 15px;
+  background: linear-gradient(90deg, #ff0077, #00eaff);
+  border: none;
+  padding: 14px 35px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 20px #00eaff;
+  transition: all 0.3s;
+}
+
+.support-form button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 30px #ff0077, 0 0 40px #00eaff;
+}
+
+/* ===== Footer ===== */
+.support-footer {
+  text-align: center;
+  padding: 30px 0;
+  background: #02000b;
+  color: #777;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+  .hero-btn {
+    font-size: 1rem;
+  }
+}

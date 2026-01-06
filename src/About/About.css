@@ -1,0 +1,151 @@
+/* ===== Global Setup ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", "Poppins", sans-serif;
+}
+
+.about-page {
+  background: radial-gradient(circle at top, #0b0b1e, #000);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin-top: 2.7vw;
+}
+
+/* ===== Hero Section ===== */
+.about-hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+  background: linear-gradient(180deg, #1a0033 0%, #000 100%);
+}
+
+.neon-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px #ff0077, 0 0 20px #00eaff;
+}
+
+.neon-title span {
+  color: #00eaff;
+  text-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+}
+
+.hero-text {
+  max-width: 750px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+/* ===== About Cards ===== */
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px 8%;
+}
+
+.about-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(0, 234, 255, 0.1);
+  transition: 0.3s ease-in-out;
+  backdrop-filter: blur(8px);
+}
+
+.about-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(0, 234, 255, 0.3);
+}
+
+.about-card h2 {
+  font-size: 1.5rem;
+  color: #00eaff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+.about-card p,
+.about-card li {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.about-card ul {
+  list-style: none;
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.about-card li::before {
+  content: \"➤ \";
+  color: #ff0077;
+}
+
+/* ===== Join Section ===== */
+.about-join {
+  text-align: center;
+  margin-top: 80px;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #000, #0a0033);
+}
+
+.about-join h2 {
+  font-size: 2.2rem;
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.about-join p {
+  max-width: 600px;
+  margin: 20px auto;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.join-btn {
+  background: linear-gradient(90deg, #ff0077, #00eaff);
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00eaff;
+  transition: all 0.3s ease;
+}
+
+.join-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px #ff0077, 0 0 35px #00eaff;
+}
+
+/* ===== Footer ===== */
+.about-footer {
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9rem;
+  color: #777;
+  background: #01010a;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .neon-title {
+    font-size: 2.2rem;
+  }
+  .hero-text {
+    font-size: 1rem;
+  }
+}

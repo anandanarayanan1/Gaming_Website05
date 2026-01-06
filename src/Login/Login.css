@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.index{
+margin-top: 10vw;
+margin-left: 38vw;
+}
+
+label{
+    color: white;
+}
+
+.log{
+    color: white;
+}
