@@ -3,8 +3,10 @@ import "./Home.css";
 
 // Carousel images
 import pubg from "../img-hover/Days.png";
+import lord from "../Carousel img/lord.jpg"
 import ring from "../Carousel img/ring.jpg";
 import vallen from "../Carousel img/vallen.jpg";
+import zoombie from "../Carousel img/Zoombie.jpg"
 
 
 // Game images
@@ -133,7 +135,7 @@ export default function Home() {
       {/* Carousel */}
       <div id="demo" className="carousel slide" data-bs-ride="carousel">
         <div className="carousel-indicators">
-          {[...Array(3)].map((_, i) => (
+          {[...Array(5)].map((_, i) => (
             <button
               key={i}
               type="button"
@@ -145,7 +147,7 @@ export default function Home() {
         </div>
 
         <div className="carousel-inner">
-          {[pubg, ring, vallen].map((img, i) => (
+          {[pubg, lord, ring, vallen, zoombie].map((img, i) => (
             <div key={i} className={`carousel-item ${i === 0 ? "active" : ""}`}>
               <img
                 src={img}
