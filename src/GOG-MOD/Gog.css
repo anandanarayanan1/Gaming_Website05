@@ -443,6 +443,10 @@ input[type="range"] {
       height: 20vh;
     }
 
+    .glow-text{
+      margin-top: 6vw;
+    }
+
     .final{
       display: flex;
       position: absolute;
@@ -452,7 +456,19 @@ input[type="range"] {
       gap: 1.8vw;
       }
 
+    .card-hello{
+      margin-left: 42vw;
+    }
 
+    .img-wrap {
+      position: relative;
+      
+}
+    .img-wrap img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+}
 
     .final a{
       text-decoration: none;
