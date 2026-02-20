@@ -2,10 +2,10 @@ import React, { useState } from "react";
 import "./Bestseller.css";
 
 // Images
-import gun from "../Bestseller 2row/dying.jpg";
-import grail from "../Bestseller 2row/jedi.jpg";
-import double from "../Bestseller 2row/remaster.jpg";
-import chores from "../Bestseller img/witcher.jpg";
+import dying from "../Bestseller 2row/dying.jpg";
+import jedi from "../Bestseller 2row/jedi.jpg";
+import remaster from "../Bestseller 2row/remaster.jpg";
+import witcher from "../Bestseller img/witcher.jpg";
 import fortnite from "../img-hover/fortnite.jpg";
 import tower from "../img-hover/tower.jpg";
 import assain from "../img-hover/assain.jpg";
@@ -18,10 +18,10 @@ export default function Gog() {
   const [showCart, setShowCart] = useState(false);
 
   const games = [
-    { id: 1, name: "Guns of Glory: Lost Island", old: 69.99, new: 5.19, img: gun, discount: "-88%" },
-    { id: 2, name: "Tainted Grail: The Fall of Avalon", old: 69.99, new: 4.99, img: grail, discount: "-86%" },
-    { id: 3, name: "Van Helsing: Double Pack", old: 39.99, new: 7.99, img: double, discount: "-80%" },
-    { id: 4, name: "Chorus", old: 79.99, new: 4.99, img: chores, discount: "-55%" },
+    { id: 1, name: "Guns of Glory: Lost Island", old: 69.99, new: 5.19, img: dying, discount: "-88%" },
+    { id: 2, name: "Tainted Grail: The Fall of Avalon", old: 69.99, new: 4.99, img: jedi, discount: "-86%" },
+    { id: 3, name: "Van Helsing: Double Pack", old: 39.99, new: 7.99, img: remaster, discount: "-80%" },
+    { id: 4, name: "Chorus", old: 79.99, new: 4.99, img: witcher, discount: "-55%" },
     { id: 5, name: "Fortnite Battle Royale", old: 95.99, new: 6.39, img: fortnite, discount: "-55%" },
     { id: 6, name: "Tower of Time", old: 79.99, new: 8.69, img: tower, discount: "-47%" },
     { id: 7, name: "Assassin's Creed Shadows", old: 69.77, new: 3.99, img: assain, discount: "-44%" },
@@ -57,7 +57,7 @@ export default function Gog() {
     <div className="browse-all">
       {/* Header */}
       <div className="header">
-        <h1 className="browse glow-text">Best-Seller Game Deals</h1>
+        <h1 className="browseglow-text">Best-Seller Game Deals</h1>
         <div className="cart-icon" onClick={() => setShowCart(!showCart)}>
           🛒 <span>{totalItems}</span>
         </div>

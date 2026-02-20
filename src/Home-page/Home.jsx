@@ -2,11 +2,11 @@ import React, { useEffect, useState } from "react";
 import "./Home.css";
 
 // Carousel images
-import pubg from "../img-hover/Days.png";
-import lord from "../Carousel img/lord.jpg"
-import ring from "../Carousel img/ring.jpg";
-import vallen from "../Carousel img/vallen.jpg";
-import zoombie from "../Carousel img/Zoombie.jpg"
+import lord from "../Home img carousel/stalker.jpg";
+import warfare from "../Home img carousel/red.jpg";
+import upgrade from "../Home img carousel/warfare.jpg";
+import vallen from "../Home img carousel/god.jpg";
+import zoombie from "../Home img carousel/gta5.jpg";
 
 
 // Game images
@@ -133,6 +133,7 @@ export default function Home() {
   return (
     <div className="home-wrapper">
       {/* Carousel */}
+      
       <div id="demo" className="carousel slide" data-bs-ride="carousel">
         <div className="carousel-indicators">
           {[...Array(5)].map((_, i) => (
@@ -147,13 +148,13 @@ export default function Home() {
         </div>
 
         <div className="carousel-inner">
-          {[pubg, lord, ring, vallen, zoombie].map((img, i) => (
+          {[lord, warfare, upgrade, vallen, zoombie].map((img, i) => (
             <div key={i} className={`carousel-item ${i === 0 ? "active" : ""}`}>
               <img
                 src={img}
                 alt={`slide-${i}`}
                 className="carousel-image"
-                style={{ width: "100vw", height: "69vh", marginTop: "0.7vw" }}
+                style={{ width: "100vw", height: "75vh", marginTop: "0.7vw" }}
               />
             </div>
           ))}

@@ -18,7 +18,7 @@
  
 }
 
-.glow-text {
+.browseglow-text {
   font-size: 2.5rem;
   background: linear-gradient(90deg, #ff6a00, #ee0979);
   -webkit-background-clip: text;
@@ -74,7 +74,7 @@ input[type="range"] {
   padding: 2rem 5%;
 }
 
-.card {
+.card-glass {
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(10px);
   border-radius: 16px;
@@ -83,9 +83,9 @@ input[type="range"] {
   position: relative;
 }
 
-.card:hover {
+.card-glass:hover {
   transform: translateY(-8px);
-  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 25px rgba(123, 123, 123, 0.852);
 }
 
 .img-wrap {
@@ -434,7 +434,7 @@ input[type="range"] {
   position: relative;
    width: 74vw;
   margin-top: 3vw;
-  margin-left: -20vw;
+  margin-left: 25.3vw;
 }
 
 .card-glass:hover {
@@ -482,6 +482,10 @@ input[type="range"] {
 .new-price {
   color: #00ffcc;
   font-weight: bold;
+}
+
+.cart-icon{
+  margin-left: 9.5vw;
 }
 
 .cart-btn {
@@ -553,6 +557,7 @@ input[type="range"] {
   font-size: 0.9rem;
   opacity: 0.7;
 }
+
 
 /* Glassmorphism */
 .glass {

@@ -2,14 +2,14 @@ import React, { useState } from "react";
 import "./Gog.css";
 
 // Images
-import gun from "../img-hover/gun.jpg";
-import grail from "../img-hover/grail.png";
-import double from "../img-hover/double.jpg";
-import chores from "../img-hover/chores.jpg";
-import fortnite from "../img-hover/fortnite.jpg";
-import tower from "../img-hover/tower.jpg";
-import assain from "../img-hover/assain.jpg";
-import bound from "../img-hover/bound.jpg";
+import red from "../Home img carousel/red.jpg";
+import cry from "../Home img carousel/cry.jpg";
+import god from "../Home img carousel/god.jpg";
+import gta5 from "../Home img carousel/gta5.jpg";
+import stalker from "../Home img carousel/stalker.jpg";
+import gone from "../Home img carousel/gone.jpg";
+import counter from "../Home img carousel/counter.jpg";
+import gears from "../Home img carousel/gears.jpg";
 
 // GOG Icon
 import gog from "../Bestseller 2row/gog.png";
@@ -20,14 +20,14 @@ export default function Gog() {
   const [showCart, setShowCart] = useState(false);
 
   const games = [
-    { id: 1, name: "Guns of Glory: Lost Island", old: 69.99, new: 5.19, img: gun, discount: "-88%" },
-    { id: 2, name: "Tainted Grail: The Fall of Avalon", old: 69.99, new: 4.99, img: grail, discount: "-86%" },
-    { id: 3, name: "Van Helsing: Double Pack", old: 39.99, new: 7.99, img: double, discount: "-80%" },
-    { id: 4, name: "Chorus", old: 79.99, new: 4.99, img: chores, discount: "-55%" },
-    { id: 5, name: "Fortnite Battle Royale", old: 95.99, new: 6.39, img: fortnite, discount: "-55%" },
-    { id: 6, name: "Tower of Time", old: 79.99, new: 8.69, img: tower, discount: "-47%" },
-    { id: 7, name: "Assassin's Creed Shadows", old: 69.77, new: 3.99, img: assain, discount: "-44%" },
-    { id: 8, name: "Bound by Flame", old: 39.99, new: 6.44, img: bound, discount: "-50%" },
+    { id: 1, name: "Guns of Glory: Lost Island", old: 69.99, new: 5.19, img: red, discount: "-88%" },
+    { id: 2, name: "Tainted Grail: The Fall of Avalon", old: 69.99, new: 4.99, img: cry, discount: "-86%" },
+    { id: 3, name: "Van Helsing: Double Pack", old: 39.99, new: 7.99, img: god, discount: "-80%" },
+    { id: 4, name: "Chorus", old: 79.99, new: 4.99, img: gta5, discount: "-55%" },
+    { id: 5, name: "Fortnite Battle Royale", old: 95.99, new: 6.39, img: stalker, discount: "-55%" },
+    { id: 6, name: "Tower of Time", old: 79.99, new: 8.69, img: gone, discount: "-47%" },
+    { id: 7, name: "Assassin's Creed Shadows", old: 69.77, new: 3.99, img: counter, discount: "-44%" },
+    { id: 8, name: "Bound by Flame", old: 39.99, new: 6.44, img: gears, discount: "-50%" },
   ];
 
   const filteredGames = games.filter((game) => game.new <= price);
@@ -69,7 +69,7 @@ export default function Gog() {
     <div className="browse-all1">
       {/* 🔥 Header */}
       <div className="header">
-        <h1 className="browseglow-text"> GOG Game Deals</h1>
+        <h1 className="glow-text"> GOG Game Deals</h1>
         <div className="cart-icon" onClick={() => setShowCart(!showCart)}>
           🛒 <span>{cart.length}</span>
         </div>

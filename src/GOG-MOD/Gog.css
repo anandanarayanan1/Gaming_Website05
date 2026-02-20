@@ -75,16 +75,16 @@ input[type="range"] {
   padding: 3vw 7vw;
 }
 
-.card {
+.card-hello {
   background: #1a1a1d;
   border-radius: 15px;
   overflow: hidden;
   transition: 0.4s ease;
   box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
 }
-.card:hover {
+.card-hello:hover {
   transform: translateY(-8px);
-  box-shadow: 0 0 25px rgba(255, 60, 60, 0.4);
+  box-shadow: 0 0 25px rgba(239, 227, 227, 0.923);
 }
 .img-wrap {
   position: relative;
@@ -428,6 +428,7 @@ input[type="range"] {
    width: 74vw;
   margin-top: 3vw;
   align-items: center;
+  margin-left: 19vw;
 }
 
 .card-hello:hover {
